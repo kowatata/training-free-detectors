@@ -1,0 +1,9 @@
+[submodule "GLTR"]
+	path = GLTR
+	url = https://github.com/HendrikStrobelt/detecting-fake-text.git
+[submodule "DetectLLM"]
+	path = DetectLLM
+	url = https://github.com/mbzuai-nlp/DetectLLM.git
+[submodule "PHD"]
+	path = PHD
+	url = https://github.com/ArGintum/GPTID.git

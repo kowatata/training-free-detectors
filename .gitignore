@@ -1,0 +1,10 @@
+**/model_cache/
+**/results/
+outputs/
+__pycache__/
+*.pyc
+
+# Local Conda environments
+/GLTR/GLTR/
+/DetectLLM/DetectLLM/
+/PHD/PHD/

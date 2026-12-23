@@ -1,0 +1,5 @@
+{
+  "gltr": {"url": "http://127.0.0.1:5001", "project": "gpt-2-small"},
+  "detectllm": {"model": "gpt2", "cache_dir": "DetectLLM/model_cache", "device": "cpu"},
+  "phd": {"model": "roberta-base", "cache_dir": "PHD/model_cache", "device": "cpu"}
+}
