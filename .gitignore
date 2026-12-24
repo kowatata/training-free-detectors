@@ -9,4 +9,8 @@ __pycache__/
 /DetectLLM/DetectLLM/
 /PHD/PHD/
 /FourierGPT/FourierGPT/
-/FourierGPT/FourierGPT/
+
+# Local datasets (source code and licenses remain tracked)
+/GLTR/data/
+/DetectLLM/data/
+/PHD/data/
