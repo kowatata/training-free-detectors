@@ -1,6 +1,8 @@
 **/model_cache/
 **/results/
 outputs/
+/originals/
+.pytest_cache/
 __pycache__/
 *.pyc
 
